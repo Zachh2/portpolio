@@ -1,0 +1,709 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zachary Navea portfolio</title>
+<meta name="description" content="Zachary Navea builds software that always answers: AI-first full-stack product engineering, with case studies, tests and live links.">
+<meta name="theme-color" content="#08070e">
+<link rel="icon" href="img/icon.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mona+Sans:wdth,wght@75..125,400..900&display=swap">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<a class="skip" href="#work">Skip to projects</a>
+
+<!-- Light shared by the project pictures -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <linearGradient id="lcd-blue" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2a22e8"/><stop offset="1" stop-color="#3f56ff"/></linearGradient>
+  <radialGradient id="lcd-glow"><stop offset="0" stop-color="#4a63ff" stop-opacity=".6"/><stop offset="1" stop-color="#1a22ff" stop-opacity="0"/></radialGradient>
+  <radialGradient id="eye-glow"><stop offset="0" stop-color="#00d8ff" stop-opacity=".5"/><stop offset=".45" stop-color="#00a2ff" stop-opacity=".16"/><stop offset="1" stop-color="#0060ff" stop-opacity="0"/></radialGradient>
+</defs></svg>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#home">Zachary Navea</a>
+    <nav aria-label="Main">
+      <a href="#work">Projects</a>
+      <a class="opt" href="#build">How I build</a>
+      <a class="opt" href="#testing">Testing</a>
+      <a class="opt" href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<!-- ============================== HOME ============================== -->
+<div id="home">
+
+  <section class="hero" aria-label="Introduction">
+    <div class="room" aria-hidden="true">
+      <i class="on" data-room="chia" style="background-image:url(img/room-chia.webp)"></i>
+      <i data-room="always-answers" style="background-image:url(img/room-always-answers.webp)"></i>
+      <i data-room="enhance" style="background-image:url(img/room-enhance.webp)"></i>
+      <i data-room="edith-tionary" style="background-image:url(img/room-edith-tionary.webp)"></i>
+      <i data-room="robot" style="background-image:url(img/room-robot.webp)"></i>
+      <i data-room="server-display" style="background-image:url(img/room-server-display.webp)"></i>
+      <i data-room="ai-secretary" style="background-image:url(img/room-ai-secretary.webp)"></i>
+    </div>
+    <div class="wrap">
+      <div class="hero-text">
+        <div class="intro">
+          <h1>I build software that always answers</h1>
+          <p class="lead">I’m Zachary Navea, a full-stack product engineer who works AI-first. I start from the person using it, decide what is worth building, brief the AI, and prove the result with tests.</p>
+        </div>
+        <div class="more">
+          <dl class="facts">
+            <div><dt>Category</dt><dd>Software Development</dd></div>
+            <div><dt>Experience level</dt><dd>Senior</dd></div>
+            <div><dt>Open to</dt><dd>Remote, long-term product work</dd></div>
+          </dl>
+          <div class="btns">
+            <a class="btn" href="#work">See the projects</a>
+            <a class="btn line" href="https://www.zyckee.com/" target="_blank" rel="noopener">Live product <svg class="out" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 1h8v8M11 1 1 11" fill="none" stroke="currentColor" stroke-width="2"/></svg></a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="stage" id="device">
+      <picture><source media="(max-width:940px)" srcset="img/device-narrow.webp" width="750" height="1060"><img class="poster" src="img/device-wide.webp" width="910" height="1150" alt="EDITH-tionary, a yellow handheld device with a blue screen and a keypad"></picture>
+      <canvas aria-hidden="true"></canvas>
+      <nav class="pad" aria-label="Keypad: every key opens something">
+        <a href="#chia" class="key" data-cap="1" data-label="CHIA" data-c="#b45cff" data-room="chia" data-lcd="1 CHIA|Messenger bot|19,763 bot users|109 commands" aria-label="1: CHIA"></a>
+        <a href="#always-answers" class="key" data-cap="2" data-label="Answers" data-c="#ff5f46" data-room="always-answers" data-lcd="2 Always answers|Crash, hang, timeout|Every command ends|in a clear answer" aria-label="2: commands that always answer"></a>
+        <a href="#enhance" class="key" data-cap="3" data-label="Enhance" data-c="#ff72f5" data-room="enhance" data-lcd="3 Photo and video|AI upscaling, 4x|No graphics card|needed on the server" aria-label="3: Enhance"></a>
+        <a href="#build" class="key red" data-cap="A" data-label="Method" data-c="#ff6a4d" data-lcd="A How I build|AI writes the code.|I own whether|it works." aria-label="A: how I build"></a>
+        <a href="#edith-tionary" class="key" data-cap="4" data-label="EDITH" data-c="#ffc02b" data-room="edith-tionary" data-lcd="4 EDITH-tionary|Handheld dictionary|Champion, Eureka!|Type on it inside" aria-label="4: EDITH"></a>
+        <a href="#robot" class="key" data-cap="5" data-label="Robot" data-c="#16dcff" data-tint="#9adfff" data-room="robot" data-lcd="5 Robot face|Two eyes on a|round display|On the bench" aria-label="5: Robot"></a>
+        <a href="#server-display" class="key" data-cap="6" data-label="Display" data-c="#6174ff" data-tint="#8f9bff" data-room="server-display" data-lcd="6 Server display|Server offline|Check internet|(a real message)" aria-label="6: Display"></a>
+        <a href="#testing" class="key red" data-cap="B" data-label="Tests" data-c="#ff6a4d" data-lcd="B Testing|488 tests|486 passed|0 failed" aria-label="B: testing"></a>
+        <a href="#ai-secretary" class="key" data-cap="7" data-label="Secretary" data-c="#3ddc84" data-tint="#b9f5d2" data-room="ai-secretary" data-lcd="7 AI Secretary|Django + Tailwind|Built with|Claude Code" aria-label="7: Secretary"></a>
+        <a href="#contact" class="key" data-cap="8" data-label="Yours?" data-c="#ffc02b" data-lcd="8 Your project?|This key is free.|Tell me who is|stuck, and where." aria-label="8: your project"></a>
+        <a href="https://www.zyckee.com/" target="_blank" rel="noopener" class="key" data-cap="9" data-label="Live" data-c="#ffc02b" data-lcd="9 Live product|www.zyckee.com|Opens in a new tab|" aria-label="9: live product, zyckee.com"></a>
+        <a href="#skills" class="key red" data-cap="C" data-label="Skills" data-c="#ff6a4d" data-lcd="C Skills|.NET C# React Vue|Azure AWS CI/CD|Playwright, prompts" aria-label="C: Skills"></a>
+        <button type="button" id="motion" class="key red" data-cap="*" data-label="Motion" data-c="#ff6a4d" data-lcd="* Motion|Press to stop or|start everything|that moves" aria-label="Stop or start motion" aria-pressed="false"></button>
+        <a href="#contact" class="key" data-cap="0" data-label="Contact" data-c="#ffc02b" data-lcd="0 Contact|Open to remote|product work|" aria-label="0: Contact"></a>
+        <a href="#prompt" class="key red" data-cap="#" data-label="Prompt" data-c="#ff6a4d" data-lcd="# From brief to test|One feature,|from the prompt|to the proof" aria-label="Number sign: from brief to tests"></a>
+        <a href="#events" class="key red" data-cap="D" data-label="Events" data-c="#ff6a4d" data-lcd="D Events|Where I learn from|other builders|" aria-label="D: Events"></a>
+      </nav>
+    </div>
+    <p class="stage-note">I built this device. Every key works.</p>
+  </section>
+
+  <section class="proof" aria-label="Numbers you can check">
+    <div class="wrap">
+      <ul>
+        <li><a href="https://www.zyckee.com/stats" target="_blank" rel="noopener"><b class="led">19,763</b><span class="what">bot users in 288 group chats</span><em>Open the live counter</em></a></li>
+        <li><a href="#testing"><b class="led">488</b><span class="what">automated tests, none failing</span><em>See how I test</em></a></li>
+        <li><a href="#chia"><b class="led">109</b><span class="what">chat commands, in five languages</span><em>Open CHIA</em></a></li>
+        <li><a href="#edith-tionary"><b class="led">2</b><span class="what">awards for a hardware prototype</span><em>Open EDITH-tionary</em></a></li>
+      </ul>
+    </div>
+  </section>
+  <p class="wrap small counted">Counted on 28 December 2026.</p>
+
+  <section class="band" id="work" style="padding-top:clamp(52px,6vw,90px)">
+    <div class="wrap">
+      <h2>Projects</h2>
+      <p class="lead mute">Seven projects. Every picture opens the full story.</p>
+      <div class="cards gap">
+
+        <a class="card flag rise" href="#chia" style="--c:#b45cff">
+          <div class="pic"><video class="art" muted loop playsinline preload="metadata" poster="img/chia-loop.webp" width="1280" height="720" aria-label="Clips of CHIA: a music visualiser, a weekly recap and a sudoku race"><source media="(max-width:940px)" src="media/chia-loop-tall.mp4" type="video/mp4"><source src="media/chia-loop.mp4" type="video/mp4"></video></div>
+          <span class="cap" aria-hidden="true">1</span>
+          <div class="txt">
+            <h3>CHIA</h3>
+            <p><span class="big">A Messenger bot, and the workspace behind it.</span></p><p>Music, games, weather and group tools inside the chat people already use, plus a website where anyone can run their own copy.</p>
+            <p class="tags">Node.js, Express, PostgreSQL, REST API</p>
+            <span class="open">Open the case study</span>
+          </div>
+        </a>
+
+        <a class="card rise" href="#always-answers" style="--c:#ff5f46">
+          <div class="pic"><div class="art logs"><img src="img/logs.webp" width="1072" height="512" alt="Terminal filling with status code 500 warnings"><div class="talk" aria-hidden="true"><span class="wait">╭┈ ❒ [ MUSIC ⏳ ]
+├ Downloading…
+╰┈➤ please wait</span><span class="told">╭┈ ❒ [ MUSIC ⚠️ ]
+├ This is taking too long.
+├ Please try again.
+╰┈━━━━━━━</span></div></div></div>
+          <span class="cap" aria-hidden="true">2</span>
+          <span class="start">Start here: a feature I shaped end to end</span>
+          <div class="txt">
+            <h3>Commands that always answer</h3>
+            <p>People were stuck on “please wait”. One rule, in one place, fixed it for every command.</p>
+            <p class="tags">Product decision, reliability, tests</p>
+            <span class="open">Open the case study</span>
+          </div>
+        </a>
+
+        <a class="card rise" href="#enhance" style="--c:#ff72f5">
+          <div class="pic"><div class="art wipe"><img src="img/enhance-before.webp" width="320" height="200" alt=""><img src="img/enhance-after.webp" width="1280" height="800" alt="Close-up of a glowing keyboard: blurry on one side, sharpened by the tool on the other"><i></i></div></div>
+          <span class="cap" aria-hidden="true">3</span>
+          <div class="txt">
+            <h3>Photo and Video Enhance</h3>
+            <p>AI upscaling on a server with no graphics card, and a straight answer when a job is too big.</p>
+            <p class="tags">Python, ncnn, FFmpeg, Node.js</p>
+            <span class="open">Open the case study</span>
+          </div>
+        </a>
+
+        <a class="card tall rise" href="#edith-tionary" style="--c:#ffc02b">
+          <div class="pic"><svg class="art edith" viewBox="0 0 1000 1352" preserveAspectRatio="xMidYMin slice" role="img" aria-label="The real EDITH-tionary: a yellow handmade case with a screen and a keypad">
+            <image href="img/edith.webp" width="1000" height="1352"/>
+            <polygon points="229,176 740,204 738,357 226,330" fill="url(#lcd-blue)"/>
+            <path class="dots" transform="matrix(3.93 .215 -.055 3.12 236 183)" fill="#f4f7ff"/>
+            <rect class="lit-key" data-k="0" x="373" y="948" width="81" height="76" rx="7" transform="rotate(2.500 413.5 986)"/>
+            <rect class="lit-key" data-k="1" x="281" y="634" width="76" height="71" rx="7" transform="rotate(2.500 319 669.5)"/>
+            <rect class="lit-key" data-k="2" x="382" y="640" width="77" height="72" rx="7" transform="rotate(2.500 420.5 676)"/>
+            <rect class="lit-key" data-k="3" x="487" y="646" width="76" height="68" rx="7" transform="rotate(2.500 525 680)"/>
+            <rect class="lit-key" data-k="4" x="275" y="734" width="78" height="72" rx="7" transform="rotate(2.500 314 770)"/>
+            <rect class="lit-key" data-k="5" x="381" y="739" width="78" height="72" rx="7" transform="rotate(2.500 420 775)"/>
+            <rect class="lit-key" data-k="6" x="485" y="746" width="78" height="71" rx="7" transform="rotate(2.500 524 781.5)"/>
+            <rect class="lit-key" data-k="7" x="271" y="837" width="79" height="72" rx="7" transform="rotate(2.500 310.5 873)"/>
+            <rect class="lit-key" data-k="8" x="379" y="841" width="80" height="73" rx="7" transform="rotate(2.500 419 877.5)"/>
+            <rect class="lit-key" data-k="9" x="483" y="846" width="81" height="72" rx="7" transform="rotate(2.500 523.5 882)"/>
+            <rect class="lit-key" data-k="A" x="590" y="649" width="79" height="71" rx="7" transform="rotate(2.500 629.5 684.5)"/>
+            <rect class="lit-key" data-k="B" x="592" y="752" width="79" height="73" rx="7" transform="rotate(2.500 631.5 788.5)"/>
+            <rect class="lit-key" data-k="C" x="590" y="852" width="79" height="75" rx="7" transform="rotate(2.500 629.5 889.5)"/>
+          </svg></div>
+          <span class="cap" aria-hidden="true">4</span>
+          <div class="txt">
+            <h3>EDITH-tionary</h3>
+            <p>A handheld dictionary you type on like an old phone. It won two awards.</p>
+            <p class="tags">Hardware, LCD, matrix keypad</p>
+            <span class="open">Open it and type</span>
+          </div>
+        </a>
+
+        <a class="card wide rise" href="#robot" style="--c:#16dcff">
+          <div class="pic"><svg class="art robot" viewBox="0 0 1200 784" preserveAspectRatio="xMinYMid slice" role="img" aria-label="Robot face: two glowing cyan eyes on a round display, with open wiring around it">
+            <image href="img/robot-blank.webp" width="1200" height="784"/>
+            <g class="shine"><circle cx="239" cy="214" r="250" fill="url(#eye-glow)"/><circle cx="445" cy="432" r="250" fill="url(#eye-glow)"/></g>
+            <g class="gaze"><image class="eye" href="img/robot-eye-1.webp" x="140" y="85" width="190" height="260"/><image class="eye" href="img/robot-eye-2.webp" x="345" y="305" width="200" height="255"/></g>
+          </svg></div>
+          <span class="cap" aria-hidden="true">5</span>
+          <div class="txt">
+            <h3>Robot face</h3>
+            <p>Two eyes on a round display, powered by a battery pack.</p>
+            <p class="tags">Hardware, round display</p>
+            <span class="open">Open the project</span>
+          </div>
+        </a>
+
+        <a class="card wide rise" href="#server-display" style="--c:#6174ff">
+          <div class="pic"><svg class="art" viewBox="0 0 1100 854" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Blue character display reading: Server offline, Check internet">
+            <image href="img/lcd-blank.webp" width="1100" height="854"/>
+            <ellipse class="backlight" cx="560" cy="480" rx="640" ry="330" transform="rotate(-11 560 480)" fill="url(#lcd-glow)"/>
+            <image class="type1" href="img/lcd-line-1.webp" x="184" y="372" width="514" height="144"/><image class="type2" href="img/lcd-line-2.webp" x="194" y="415" width="512" height="142"/>
+          </svg></div>
+          <span class="cap" aria-hidden="true">6</span>
+          <div class="txt">
+            <h3>Server display</h3>
+            <p>A small screen that says what went wrong and what to do next.</p>
+            <p class="tags">Hardware, LCD, networking</p>
+            <span class="open">Open the project</span>
+          </div>
+        </a>
+
+        <a class="card strip rise" href="#ai-secretary" style="--c:#3ddc84">
+          <div class="pic"><svg class="art" viewBox="0 0 1300 584" preserveAspectRatio="xMaxYMid slice" role="img" aria-label="The AI Secretary project in a code editor, next to a terminal">
+            <g class="zoom"><image href="img/secretary.webp" width="1300" height="584"/><rect class="cursor" x="1002" y="456" width="15" height="31" transform="rotate(-5 1002 456)" fill="#e9e6f2"/></g>
+          </svg></div>
+          <span class="cap" aria-hidden="true">7</span>
+          <div class="txt">
+            <h3>AI Secretary</h3>
+            <p>An early Django web app, built with Claude Code.</p>
+            <p class="tags">Django, Tailwind CSS, Google Cloud CLI</p>
+            <span class="open">Open the project</span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="band build" id="build">
+    <div class="wrap">
+      <h2>AI writes most of the code. I own whether it works.</h2>
+      <p class="lead mute">Tools I use: Claude Code, Replit Agent and ChatGPT.</p>
+      <ol class="steps gap">
+        <li><span class="lamp" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.300" stroke-linecap="round" stroke-linejoin="round"><circle cx="14" cy="14" r="8.500"/><path d="m20.500 20.500 7.500 7.500"/></svg></span><h3>Find the problem</h3><p>Read the complaint, reproduce it, and use the product myself.</p></li>
+        <li><span class="lamp" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.300" stroke-linecap="round" stroke-linejoin="round"><path d="M6 7h20v15H15l-6 5v-5H6z"/><path d="M11 12h10M11 17h6"/></svg></span><h3>Write the story</h3><p>Who it’s for, what done looks like, the edge cases, and what I’m leaving out.</p></li>
+        <li><span class="lamp" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.300" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="6" width="24" height="20" rx="3.500"/><path d="m10 12 4 4-4 4M17 20h6"/></svg></span><h3>Brief the AI</h3><p>Goal, rules and edge cases, with the tests asked for first.</p></li>
+        <li><span class="lamp" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.300" stroke-linecap="round" stroke-linejoin="round"><path d="M16 4 26 8v8c0 6-4 10-10 12C10 26 6 22 6 16V8z"/><path d="m11.500 15.500 3.500 3.500 6-7"/></svg></span><h3>Check the result</h3><p>Run the tests, then use it in the real product. Passing tests are not the end.</p></li>
+        <li><span class="lamp" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.300" stroke-linecap="round" stroke-linejoin="round"><path d="M4 17h6l3-9 5 17 4-11 2 3h4"/></svg></span><h3>Ship and watch</h3><p>Read the failure counts, then write down the decision and the reason.</p></li>
+      </ol>
+      <div class="two rise" style="margin-top:clamp(70px,8.500vw,130px)">
+        <div>
+          <div class="note">
+            <h3>Decision note: help output</h3>
+            <dl>
+              <div><dt>Rule</dt><dd>Show ten commands per page. Never send the next page on its own.</dd></div>
+              <div><dt>Why</dt><dd>The full list arrived as a wall of messages, and in a group chat that is spam.</dd></div>
+              <div><dt>How to apply</dt><dd>Keep page navigation such as -&NoBreak;help&nbsp;2. Only “help all” sends the whole list, in one message.</dd></div>
+            </dl>
+          </div>
+          <p class="small mute" style="margin-top:40px">CHIA’s repository holds 15 notes like this. They are written for the AI to read before it changes the code, so a decision made once stays made.</p>
+        </div>
+        <div>
+          <h3 style="font-size:clamp(25px,2.400vw,34px)">Three times the AI was wrong, and what changed</h3>
+          <ul class="wrong">
+            <li><b>Tests passed, but people still got the old behaviour.</b><span>An older copy of the command was loading first. Tests now start from the file the real loader picks.</span></li>
+            <li><b>A layout was right in the tests and broken in Messenger.</b><span>A screenshot from the real app settled it. Text checks no longer count as proof of how something looks.</span></li>
+            <li><b>The bot could react, so it was assumed to be able to reply.</b><span>It couldn’t. A reaction is no longer accepted as evidence that messages are being delivered.</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band testing" id="testing">
+    <div class="wrap">
+      <h2>How I test code that AI wrote</h2>
+      <div class="board rise">
+        <p class="score"><b id="count">488</b><span>tests in 66 files</span></p>
+        <canvas id="lights" role="img" aria-label="488 lights, one for each test: 486 green, 2 yellow, none red"></canvas>
+        <p class="key-line"><span>486 passed</span><span>2 skipped</span><span>0 failed</span></p>
+      </div>
+      <div class="two" style="margin-top:clamp(40px,5vw,72px)">
+        <div>
+          <p class="lead" style="margin-top:0">One light is one test from the last full run of CHIA. The whole suite takes under a minute, short enough to run after every change.</p>
+          <p style="margin-top:18px" class="small mute">This website is tested too: Playwright opens every project on phone, tablet and desktop sizes.</p>
+        </div>
+        <div class="rules">
+          <div><h3>Test what people see</h3><p>Not “the function returned”, but “the message in the chat changed”.</p></div>
+          <div><h3>Fake the clock and the network</h3><p>A ten-minute timeout is tested in milliseconds, and no test touches a real account.</p></div>
+          <div><h3>Break it on purpose</h3><p>Damaged save files, dropped connections, a full queue, a command that never ends.</p></div>
+          <div><h3>Name the promise</h3><p>Each test reads like a sentence, so a failure tells me which promise broke.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band prompt" id="prompt">
+    <div class="wrap">
+      <h2>From brief to tests: one feature</h2>
+      <p class="lead mute">-&NoBreak;errors tells me which commands failed today and why. Pick a test to see the line of the brief it proves.</p>
+      <div class="two gap rise">
+        <div class="window">
+          <div class="bar"><span>The brief</span><button class="copy" type="button" id="copy">Copy</button></div>
+<pre id="brief-text"><b>Goal</b>
+<span>When a command fails in a group, I want to know which one and why, without reading anyone’s chat.</span>
+<span> </span>
+<b>Story</b>
+<span>As the admin, I send -errors on my phone and see today’s failures, worst first, with the reason and the line of code.</span>
+<span> </span>
+<b>Rules</b>
+<span data-rule="0">- Crashed, timed out and not sent are real failures.</span>
+<span data-rule="0">- “The command answered with an error” is listed apart. That is usually a typo.</span>
+<span data-rule="1">- Never store chat messages. Remove links, keys, IDs and emails from reasons.</span>
+<span data-rule="2">- Keep 7 days, in Manila time.</span>
+<span>- Counting a failure must never cause another one.</span>
+<span> </span>
+<b>Edge cases</b>
+<span data-rule="3">- The connection dropped: that is “not sent”, not a crash.</span>
+<span data-rule="4">- Nothing failed today: say so.</span>
+<span data-rule="5">- Someone who isn’t an admin asks: refuse.</span>
+<span> </span>
+<b>Tests first</b>
+<span>One test per rule and per edge case. Fake clock, temporary files, no live account.</span>
+<span> </span>
+<b>Done when</b>
+<span>The tests pass, it reads well in all five languages, and I have used it on the live bot.</span></pre>
+        </div>
+        <div>
+          <div class="window">
+            <div class="bar"><span>What the brief turned into</span></div>
+            <div class="runner" id="maps"></div>
+          </div>
+          <p class="small mute" style="margin-top:22px">Test names are quoted from the code. The brief is rebuilt from the shipped feature and its 13 tests.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band painted" id="skills">
+    <div class="wrap">
+      <h2>Skills</h2>
+      <div class="board-keys rise">
+        <div><h3>Backend</h3><ul><li>C#</li><li>.NET</li><li>ASP.NET Core</li><li>REST API</li></ul></div>
+        <div class="r"><h3>Frontend</h3><ul><li>React</li><li>Vue.js</li></ul></div>
+        <div><h3>Cloud and delivery</h3><ul><li>Azure</li><li>AWS</li><li>CI/CD</li></ul></div>
+        <div class="r"><h3>Quality and AI</h3><ul><li>Playwright</li><li>Prompt Engineering</li></ul></div>
+      </div>
+      <p class="also"><strong>Used in the projects on this page:</strong> Node.js, Express, PostgreSQL, Python, Django, JavaScript, HTML, CSS, Tailwind CSS, MQTT, WebSocket, FFmpeg, ncnn, Google Cloud CLI, Replit, Claude Code.</p>
+    </div>
+  </section>
+
+  <section class="band" id="events">
+    <div class="wrap">
+      <h2>Events</h2>
+      <p class="lead mute">Where I go to learn from other builders.</p>
+      <div class="wall gap">
+        <button class="shot rise" type="button" data-full="img/prompt.webp" data-cap="Build with AI: Beyond the Prompt. GDG Manila, 11 April 2026, Accenture People Hub, Uptown BGC.">
+          <span class="frame"><img src="img/prompt.webp" width="1200" height="930" loading="lazy" alt="Event screen: Build with AI, Beyond the Prompt, April 11, 2026"></span>
+          <strong>Build with AI: Beyond the Prompt</strong><span class="cap2">GDG Manila, 11 April 2026</span>
+        </button>
+        <button class="shot rise" type="button" data-full="img/pattern.webp" data-cap="Build with AI: Break the Pattern. International Women’s Day 2026.">
+          <span class="frame"><img src="img/pattern.webp" width="1100" height="504" loading="lazy" alt="Event screen: Build with AI, Break the Pattern"></span>
+          <strong>Build with AI: Break the Pattern</strong><span class="cap2">International Women’s Day 2026</span>
+        </button>
+        <button class="shot rise" type="button" data-full="img/google.webp" data-cap="At a Google booth.">
+          <span class="frame"><img src="img/google.webp" width="1200" height="1100" loading="lazy" alt="Large Google G logo on a table in front of a Google banner and screen"></span>
+          <strong>Google booth</strong><span class="cap2">Demo table and screen</span>
+        </button>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ============================== CASE STUDIES ============================== -->
+
+<article class="case" style="--c:#b45cff" id="chia" data-title="CHIA">
+  <header class="cover"><div class="wrap">
+    <a class="back" href="#work">&larr; All projects</a>
+    <div class="cover-grid">
+      <div><span class="cap" aria-hidden="true">1</span><h1 tabindex="-1">CHIA</h1>
+        <p class="lead">A Messenger bot for group chats, and the website where people run their own copy of it.</p>
+        <div class="btns"><a class="btn" href="https://www.zyckee.com/" target="_blank" rel="noopener">Open zyckee.com <svg class="out" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 1h8v8M11 1 1 11" fill="none" stroke="currentColor" stroke-width="2"/></svg></a><a class="btn line" href="https://www.zyckee.com/stats" target="_blank" rel="noopener">Live stats <svg class="out" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 1h8v8M11 1 1 11" fill="none" stroke="currentColor" stroke-width="2"/></svg></a></div>
+      </div>
+      <dl class="facts">
+        <div><dt>My role</dt><dd>Owner and developer</dd></div>
+        <div><dt>Built with</dt><dd>Node.js, Express, PostgreSQL, MQTT, plain JavaScript and CSS</dd></div>
+        <div><dt>Reach</dt><dd>19,763 bot users, 288 group chats</dd></div>
+      </dl>
+    </div>
+  </div></header>
+  <div class="wrap body">
+    <figure class="media">
+      <video controls preload="none" playsinline poster="img/chia-wrapped.webp" width="1280" height="720"><source src="media/chia-showreel.mp4" type="video/mp4"></video>
+      <figcaption>The CHIA showreel: two minutes, with sound. The counters in it come from a test copy of the bot, so they differ from the live ones.</figcaption>
+    </figure>
+    <div>
+      <section class="row rise"><h2>The problem</h2>
+        <div><p>Friends already talk in Messenger group chats. Finding a song, starting a game or checking the weather meant leaving the conversation. CHIA brings those into it: type -&NoBreak;music and a title, and the song arrives where everyone can hear it.</p></div>
+      </section>
+      <section class="row rise"><h2>What I decided, and why</h2>
+        <div class="points">
+          <div><h3>Stay inside the chat</h3><p>There is nothing to install. 109 commands cover music, games, weather, group tools and AI answers.</p></div>
+          <div><h3>Speak the group’s language</h3><p>Each group picks English, Tagalog, Ilocano, Cebuano or Hiligaynon. Error messages are translated too.</p></div>
+          <div><h3>Let people run their own</h3><p>Owners choose a name, a prefix and a language on the website. Each bot gets its own process and its own data.</p></div>
+          <div><h3>Listen when it feels wrong</h3><p>Owners named their bot and it still introduced itself as CHIA. Now every reply, example and picture uses the owner’s name and prefix.</p></div>
+          <div><h3>Count, don’t read</h3><p>The weekly recap ranks people and busy hours from message counts. It never keeps what anyone wrote.</p></div>
+        </div>
+      </section>
+      <section class="row rise"><h2>How it’s built</h2>
+        <div>
+          <div class="system" role="img" aria-label="Group chats talk to the CHIA service over MQTT. The service also runs the website, saves to PostgreSQL, and starts one separate process for every bot that people own.">
+            <div class="node"><b>Group chats</b><span>Messenger, over MQTT</span></div>
+            <i class="link"></i>
+            <div class="node main"><b>CHIA service</b><span>Node.js and Express: 109 commands, more than 100 HTTP endpoints</span></div>
+            <i class="link"></i>
+            <div class="pair"><div class="node"><b>Website</b><span>zyckee.com</span></div><div class="node"><b>PostgreSQL</b><span>The lasting copy</span></div></div>
+            <i class="drop"></i>
+            <div class="bots"><div class="node"><img src="img/bot-mark.webp" width="34" height="34" alt=""><b>Bot</b></div><div class="node"><img src="img/bot-mark.webp" width="34" height="34" alt=""><b>Bot</b></div><div class="node"><img src="img/bot-mark.webp" width="34" height="34" alt=""><b>Bot</b></div></div>
+            <p class="bots-note">One process and one set of data for each owner’s bot</p>
+          </div>
+        <ul class="plain">
+          <li>One Node.js service holds the Messenger connection and serves the website through more than 100 HTTP endpoints.</li>
+          <li>PostgreSQL is the lasting copy of all data. Working files sync to it every few seconds and are restored on start.</li>
+          <li>Every extra bot is a separate process with its own database namespace, so one failing bot stays one failing bot.</li>
+          <li>Saved sessions are encrypted with AES-256-GCM, and website passwords are hashed with scrypt.</li>
+        </ul></div>
+      </section>
+      <section class="row rise"><h2>The <span class="nb">trade-off</span> I accepted</h2>
+        <div><p>Messenger has no official way to run a bot in group chats, so CHIA uses an unofficial client. Facebook can end a session at any time, and then the bot is offline until a new one is added.</p>
+        <p>I built around that risk instead of hiding it: the site says “session needed” in plain words, replies wait for a short reconnect, and a message that may already have been delivered is never sent twice.</p>
+        <p class="mute">CHIA started from the open-source BotPack project. Some commands come from other authors, who are credited in its command list.</p></div>
+      </section>
+    </div>
+    <div class="trio">
+      <button class="shot" type="button" data-full="img/chia-sudoku.webp" data-cap="Two people race to finish the same sudoku board in the chat."><span class="frame"><img src="img/chia-sudoku.webp" width="1100" height="618" loading="lazy" alt="CHIA sudoku board with two players’ scores"></span><strong>Sudoku race</strong><span class="cap2">Two players, one board, in the chat</span></button>
+      <button class="shot" type="button" data-full="img/chia-workspace.webp" data-cap="Owners switch features on and off, and change what their own bot says."><span class="frame"><img src="img/chia-workspace.webp" width="1100" height="618" loading="lazy" alt="Customize your bot screen with switches for features"></span><strong>Customize your bot</strong><span class="cap2">Switches that apply right away</span></button>
+      <button class="shot" type="button" data-full="img/code.webp" data-cap="Testing the -supreme command in Messenger, next to the code that runs it."><span class="frame"><img src="img/code.webp" width="1200" height="1010" loading="lazy" alt="Code editor beside a Messenger chat where CHIA answers a command"></span><strong>Code beside the chat</strong><span class="cap2">Testing a command in the real app</span></button>
+    </div>
+  </div>
+</article>
+
+<article class="case" style="--c:#ff5f46" id="always-answers" data-title="Commands that always answer">
+  <header class="cover"><div class="wrap">
+    <a class="back" href="#work">&larr; All projects</a>
+    <div class="cover-grid">
+      <div><span class="cap" aria-hidden="true">2</span><h1 tabindex="-1">Commands that always answer</h1>
+        <p class="lead">People were left staring at “please wait”. I made one rule for every command, and put it in one place.</p></div>
+      <dl class="facts">
+        <div><dt>Part of</dt><dd>CHIA</dd></div>
+        <div><dt>What I shaped</dt><dd>The problem, the rule and the tests</dd></div>
+        <div><dt>Built with</dt><dd>Node.js and its built-in test runner</dd></div>
+      </dl>
+    </div>
+  </div></header>
+  <div class="wrap body">
+    <figure class="media">
+      <div class="demo">
+        <div class="demo-bar">
+          <fieldset class="pick"><legend>What goes wrong?</legend>
+            <label><input type="radio" name="fail" value="crash" id="f-crash">It crashes</label>
+            <label><input type="radio" name="fail" value="hang" id="f-hang" checked>It hangs</label>
+            <label><input type="radio" name="fail" value="empty" id="f-empty">No result</label>
+          </fieldset>
+          <div class="lang"><label for="lang">Group language</label><select id="lang"><option value="en">English</option><option value="tl">Tagalog</option><option value="ilo">Ilocano</option><option value="ceb">Cebuano</option><option value="hil">Hiligaynon</option></select></div>
+        </div>
+        <div class="panes">
+          <div class="pane"><div class="pane-top"><img src="img/bot-mark.webp" width="36" height="36" alt=""><h3>Before</h3></div><div class="chat" id="before"></div></div>
+          <div class="pane"><div class="pane-top"><img src="img/bot-mark.webp" width="36" height="36" alt=""><h3>Now</h3></div><div class="chat" id="after" aria-live="polite"></div></div>
+        </div>
+      </div>
+      <figcaption>Pick a failure and compare. The replies are the bot’s own messages, in the language the group chose.</figcaption>
+    </figure>
+    <div>
+      <section class="row rise"><h2>The problem</h2>
+        <div><p>A command posts “please wait”, then does its work. If it crashed, hung or came back empty, that box stayed there. A command that never ended even locked the person out of it until the bot restarted.</p>
+        <p>In a group chat, silence is the worst reply. Nobody can tell whether to wait or try again.</p></div>
+      </section>
+      <section class="row rise"><h2>What I decided, and why</h2>
+        <div class="points">
+          <div><h3>One rule</h3><p>A command must always end with something people can see: its result, its error, or a clear notice.</p></div>
+          <div><h3>Fix it once</h3><p>Many commands were written by other people. The rule sits in the handler they all pass through, so it covers the next one as well.</p></div>
+          <div><h3>A time limit</h3><p>Three minutes, or ten for downloads. After that the person is told, and can try again.</p></div>
+          <div><h3>Say how to recover</h3><p>If nothing came back, the message shows how the command is used, in the group’s own language.</p></div>
+          <div><h3>Never guess</h3><p>If a message may already have been delivered, it isn’t sent again. An honest error beats a duplicate.</p></div>
+        </div>
+      </section>
+      <section class="row rise"><h2>How I knew it worked</h2>
+        <ul class="plain">
+          <li>11 tests act out what can go wrong: a crash, a hang, an empty result, a late answer, a file that fails to upload.</li>
+          <li>I added -&NoBreak;errors, which counts what still fails and names the command, so the next fix is the one that matters most.</li>
+          <li>I added -&NoBreak;health, which runs 10 checks on the live bot and lists problems first.</li>
+        </ul>
+      </section>
+      <section class="row rise"><h2>Where it started</h2>
+        <div><button class="shot" type="button" data-full="img/logs.webp" data-cap="CHIA’s log during an outage: every login check answered with status 500."><img src="img/logs.webp" width="1072" height="512" loading="lazy" class="photo" alt="Log lines repeating: parseAndCheckLogin got status code 500"><span class="cap2" style="margin-top:12px">CHIA’s log during an outage: every login check answered with status 500.</span></button></div>
+      </section>
+    </div>
+  </div>
+</article>
+
+<article class="case" style="--c:#ff72f5" id="enhance" data-title="Photo and Video Enhance">
+  <header class="cover"><div class="wrap">
+    <a class="back" href="#work">&larr; All projects</a>
+    <div class="cover-grid">
+      <div><span class="cap" aria-hidden="true">3</span><h1 tabindex="-1">Photo and Video Enhance</h1>
+        <p class="lead">AI upscaling on a server with no graphics card, and a straight answer when a job is too big.</p>
+        <div class="btns"><a class="btn" href="https://www.zyckee.com/photo-enhance" target="_blank" rel="noopener">Open the tool <svg class="out" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 1h8v8M11 1 1 11" fill="none" stroke="currentColor" stroke-width="2"/></svg></a></div></div>
+      <dl class="facts">
+        <div><dt>Part of</dt><dd>CHIA</dd></div>
+        <div><dt>Built with</dt><dd>Python, ncnn, FFmpeg, Node.js</dd></div>
+        <div><dt>Status</dt><dd>Live, free with a CHIA account</dd></div>
+      </dl>
+    </div>
+  </div></header>
+  <div class="wrap body">
+    <figure class="media">
+      <div class="slider" id="slider">
+        <div class="wipe"><img src="img/enhance-before.webp" width="320" height="200" alt="Glowing keyboard before: soft and blurry"><img src="img/enhance-after.webp" width="1280" height="800" alt="The same keyboard after: sharp edges and readable labels"><i></i></div>
+        <input type="range" min="0" max="100" value="50" id="wipe" aria-label="Compare before and after"><span>Before</span><span>After</span>
+      </div>
+      <figcaption>Drag to compare. Before is a crop 320 pixels wide. After is the same crop, enlarged four times by the tool’s “Best quality” model.</figcaption>
+    </figure>
+    <div>
+      <section class="row rise"><h2>The problem</h2>
+        <div><p>Good AI upscalers such as Upscayl and Video2x need a graphics card. A phone can’t run them, and CHIA’s server has no graphics card either.</p></div>
+      </section>
+      <section class="row rise"><h2>What I decided, and why</h2>
+        <div class="points">
+          <div><h3>Same models, different engine</h3><p>The open models run on the processor through ncnn, the library those apps are built on.</p></div>
+          <div><h3>Offer a fast way out</h3><p>Quick video uses FFmpeg and finishes much sooner. AI mode redraws the clip frame by frame.</p></div>
+          <div><h3>Protect the bot</h3><p>One job runs at a time, at low priority, so chat replies stay quick.</p></div>
+          <div><h3>Keep nothing</h3><p>Uploads and results are deleted after an hour, and never reach the database.</p></div>
+        </div>
+      </section>
+      <section class="row rise"><h2>Say no with a number</h2>
+        <div><p>A clip that would take more than 20 minutes is turned down before it starts. The refusal tells people exactly what would work:</p>
+        <blockquote>This clip would take about 34 minutes with AI on this server (it has no graphics card). Trim it to about 35 seconds, or use Quick enhance.</blockquote></div>
+      </section>
+      <section class="row rise"><h2>How I knew it worked</h2>
+        <ul class="plain">
+          <li>Seven tests cover sign-in, file types, upload limits and one job at a time. One of them runs the real AI engine on a small photo.</li>
+          <li>The project photos on this website went through the same engine and model.</li>
+        </ul>
+      </section>
+      <section class="row rise"><h2>Known limit</h2>
+        <div><p>It sharpens tiny letters into shapes that aren’t letters. On this website, photos with small text are mixed with their original pixels for that reason.</p></div>
+      </section>
+    </div>
+  </div>
+</article>
+
+<article class="case" style="--c:#ffc02b" id="edith-tionary" data-title="EDITH-tionary">
+  <header class="cover play">
+    <div class="stage" id="play">
+      <picture><source media="(max-width:940px)" srcset="img/play-narrow.webp" width="750" height="1060"><img class="poster" src="img/play-wide.webp" width="910" height="1150" alt="" loading="lazy"></picture>
+      <canvas aria-hidden="true"></canvas>
+      <div class="pad" role="group" aria-label="Keypad of the 3D copy">
+        <button type="button" class="tap key" data-cap="1" data-label="" aria-label="1"></button>
+        <button type="button" class="tap key" data-cap="2" data-label="ABC" aria-label="2: ABC"></button>
+        <button type="button" class="tap key" data-cap="3" data-label="DEF" aria-label="3: DEF"></button>
+        <button type="button" class="tap red key" data-cap="A" data-label="A word" aria-label="A: A word"></button>
+        <button type="button" class="tap key" data-cap="4" data-label="GHI" aria-label="4: GHI"></button>
+        <button type="button" class="tap key" data-cap="5" data-label="JKL" aria-label="5: JKL"></button>
+        <button type="button" class="tap key" data-cap="6" data-label="MNO" aria-label="6: MNO"></button>
+        <button type="button" class="tap red key" data-cap="B" data-label="Next" aria-label="B: Next"></button>
+        <button type="button" class="tap key" data-cap="7" data-label="PQRS" aria-label="7: PQRS"></button>
+        <button type="button" class="tap key" data-cap="8" data-label="TUV" aria-label="8: TUV"></button>
+        <button type="button" class="tap key" data-cap="9" data-label="WXYZ" aria-label="9: WXYZ"></button>
+        <button type="button" class="tap red key" data-cap="C" data-label="Help" aria-label="C: Help"></button>
+        <button type="button" class="tap red key" data-cap="*" data-label="Delete" aria-label="Star: Delete"></button>
+        <button type="button" class="tap key" data-cap="0" data-label="Space" aria-label="0: Space"></button>
+        <button type="button" class="tap red key" data-cap="#" data-label="Enter" aria-label="Number sign: Enter"></button>
+        <button type="button" class="tap red key" data-cap="D" data-label="Clear" aria-label="D: Clear"></button>
+      </div>
+    </div>
+    <div class="wrap">
+    <a class="back" href="#work">&larr; All projects</a>
+    <div class="cover-grid">
+      <div><span class="cap" aria-hidden="true">4</span><h1 tabindex="-1">EDITH-tionary</h1>
+        <p class="lead">A handheld dictionary you type on like an old phone.</p>
+        <p class="howto">This 3D copy works. Press <b>2</b> once for a, twice for b. <b>#</b> looks the word up, and <b>A</b> types one for you.</p>
+        <p class="vh" id="play-said" aria-live="polite"></p></div>
+      <dl class="facts">
+        <div><dt>Team</dt><dd>Clarke</dd></div>
+        <div><dt>Built with</dt><dd>LCD screen, 4×4 keypad, USB power, handmade case</dd></div>
+        <div><dt>Awards</dt><dd>Eureka! (Champion) and Showstopper Award</dd></div>
+      </dl>
+    </div>
+  </div></header>
+  <div class="wrap body">
+    <div class="duo">
+      <figure><button class="shot" type="button" data-full="img/edith.webp" data-cap="The real EDITH-tionary: the screen on top and the keypad below."><img class="photo" src="img/edith.webp" width="1000" height="1352" loading="lazy" alt="Yellow handmade device with a dark screen, a 4 by 4 keypad and the hand-painted name EDITH-tionary"></button><figcaption>The real one. Its front is the skin of the 3D copy above, which knows a small set of words written for this page.</figcaption></figure>
+      <div class="stack">
+        <figure><button class="shot" type="button" data-full="img/award-eureka.webp" data-cap="Eureka! (Champion): awarded to the team with the most innovative and creative prototype."><img class="photo" src="img/award-eureka.webp" width="1000" height="440" loading="lazy" alt="Certificate: Eureka! Champion, presented to Clarke"></button><figcaption>Eureka! (Champion), for the most innovative and creative prototype.</figcaption></figure>
+        <figure><button class="shot" type="button" data-full="img/award-showstopper.webp" data-cap="Showstopper Award: awarded to the team with the best prototype presentation."><img class="photo" src="img/award-showstopper.webp" width="900" height="850" loading="lazy" alt="Certificate: Showstopper Award, presented to Clarke"></button><figcaption>Showstopper Award, for the best prototype presentation.</figcaption></figure>
+      </div>
+    </div>
+    <div>
+      <section class="row rise"><h2>The idea</h2><div><p>Look up a word without a phone or a laptop. Type it, press Enter, and read the answer on the screen.</p></div></section>
+      <section class="row rise"><h2>The design decision</h2><div><p>A full keyboard wouldn’t fit in one hand, so the letters sit under the number keys, the way older phones did it. Delete, Enter and Clear get red keys of their own, so a typing mistake is easy to fix.</p></div></section>
+      <section class="row rise"><h2>What it won</h2><div><p>Team Clarke’s prototype took both awards on 20 November, at the Build a Breakthrough challenge: one for the prototype, and one for how we presented it.</p></div></section>
+    </div>
+  </div>
+</article>
+
+<article class="case" style="--c:#16dcff" id="robot" data-title="Robot face">
+  <header class="cover"><div class="wrap">
+    <a class="back" href="#work">&larr; All projects</a>
+    <div class="cover-grid">
+      <div><span class="cap" aria-hidden="true">5</span><h1 tabindex="-1">Robot face</h1>
+        <p class="lead">Two eyes on a round display, powered by a battery pack.</p></div>
+      <dl class="facts">
+        <div><dt>Built with</dt><dd>Round display, 11.1 V lithium battery pack, hand wiring</dd></div>
+        <div><dt>Status</dt><dd>On the bench</dd></div>
+      </dl>
+    </div>
+  </div></header>
+  <div class="wrap body">
+    <figure class="media"><button class="shot" type="button" data-full="img/robot.webp" data-cap="Mid-build: the eyes are on, and the wiring is still open."><img src="img/robot.webp" width="1200" height="784" alt="Round black display with two glowing cyan eyes, coloured wires and a battery pack"></button><figcaption>Mid-build: the eyes are on, and the wiring is still open. The blinking and the glances at the top of this page are an animation made from this photo.</figcaption></figure>
+    <div>
+      <section class="row rise"><h2>What’s working</h2>
+        <ul class="plain">
+          <li>The round display draws both eyes, each with a highlight so they look awake.</li>
+          <li>The battery pack sits beside it, so the robot isn’t tied to a wall socket.</li>
+        </ul>
+      </section>
+    </div>
+  </div>
+</article>
+
+<article class="case" style="--c:#6174ff" id="server-display" data-title="Server display">
+  <header class="cover"><div class="wrap">
+    <a class="back" href="#work">&larr; All projects</a>
+    <div class="cover-grid">
+      <div><span class="cap" aria-hidden="true">6</span><h1 tabindex="-1">Server display</h1>
+        <p class="lead">A small screen that says what went wrong and what to do about it.</p></div>
+      <dl class="facts">
+        <div><dt>Built with</dt><dd>Four-line character LCD, network connection to a server</dd></div>
+        <div><dt>Status</dt><dd>Prototype</dd></div>
+      </dl>
+    </div>
+  </div></header>
+  <div class="wrap body">
+    <figure class="media"><button class="shot" type="button" data-full="img/lcd.webp" data-cap="Line one says what happened. Line two says what to do."><img src="img/lcd.webp" width="1100" height="854" alt="Blue backlit LCD reading: Server offline. Check internet."></button><figcaption>Line one says what happened. Line two says what to do. The typing at the top of this page is an animation made from this photo.</figcaption></figure>
+    <div>
+      <section class="row rise"><h2>The moment that matters</h2><div><p>When the device can’t reach its server, it doesn’t freeze or go blank. It says “Server offline”, then “Check internet”. Four words are enough to know the device is fine and the connection isn’t.</p></div></section>
+      <section class="row rise"><h2>The same rule, in software</h2><div><p>People should never have to guess. CHIA follows the same rule in chat: <a class="text-link" href="#always-answers">Commands that always answer</a>.</p></div></section>
+    </div>
+  </div>
+</article>
+
+<article class="case" style="--c:#3ddc84" id="ai-secretary" data-title="AI Secretary">
+  <header class="cover"><div class="wrap">
+    <a class="back" href="#work">&larr; All projects</a>
+    <div class="cover-grid">
+      <div><span class="cap" aria-hidden="true">7</span><h1 tabindex="-1">AI Secretary</h1>
+        <p class="lead">An assistant web app at the scaffold stage, built with Claude Code.</p></div>
+      <dl class="facts">
+        <div><dt>Built with</dt><dd>Python, Django, Tailwind CSS</dd></div>
+        <div><dt>AI tool</dt><dd>Claude Code</dd></div>
+        <div><dt>Status</dt><dd>Early build</dd></div>
+      </dl>
+    </div>
+  </div></header>
+  <div class="wrap body">
+    <figure class="media"><button class="shot" type="button" data-full="img/secretary.webp" data-cap="The Django settings, with the Google Cloud CLI in a terminal beside them."><img src="img/secretary.webp" width="1300" height="584" alt="VS Code with the ai-secretary Django project open, and a terminal listing Google Cloud components"></button><figcaption>The Django settings, with the Google Cloud CLI in a terminal beside them.</figcaption></figure>
+    <div>
+      <section class="row rise"><h2>What’s in place</h2>
+        <ul class="plain">
+          <li>A Django project with its own config, a base template and a home page.</li>
+          <li>Tailwind CSS, set up as a Django theme app.</li>
+          <li>Claude Code settings kept in the repository, next to the code.</li>
+          <li>The Google Cloud CLI, with its BigQuery, minikube and Skaffold tools.</li>
+        </ul>
+      </section>
+      <section class="row rise"><h2>How I start a project</h2>
+        <div><p>Get one page to render, keep the AI’s settings with the code, and have the cloud tools ready before the first feature. After that, every feature has somewhere to land.</p></div>
+      </section>
+    </div>
+  </div>
+</article>
+
+<div class="wrap next-wrap" id="next-wrap" hidden>
+  <a class="next" id="next" href="#chia"><i></i><span class="cap" aria-hidden="true"></span><span><span class="mute">Next project</span><strong></strong></span></a>
+</div>
+
+<!-- ============================== CONTACT ============================== -->
+<section class="band contact" id="contact">
+  <div class="wrap">
+    <figure class="portrait"><img src="img/portrait.webp" width="636" height="708" loading="lazy" alt="Zachary Navea taking a photo in a mirror"><p>Zachary Navea</p></figure>
+    <div>
+      <h2>Have a problem that isn’t a ticket yet?</h2>
+      <p class="lead">That’s the part I like. Tell me who is stuck and where, and I’ll come back with a story, a small first version and the tests to prove it.</p>
+      <div class="btns" id="contact-links">
+        <!-- To add email, GitHub or LinkedIn, copy one of these lines and change the link and the text. -->
+        <a class="btn" href="https://www.facebook.com/zqeyscc" target="_blank" rel="noopener">Message me on Facebook <svg class="out" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 1h8v8M11 1 1 11" fill="none" stroke="currentColor" stroke-width="2"/></svg></a>
+        <a class="btn line" href="https://www.zyckee.com/" target="_blank" rel="noopener">zyckee.com <svg class="out" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 1h8v8M11 1 1 11" fill="none" stroke="currentColor" stroke-width="2"/></svg></a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p>Zachary Navea. This site was built AI-first with Claude Code and checked with Playwright.</p>
+    <p>CHIA is an independent community project and is not affiliated with Meta. Logos in event photos belong to their owners.</p>
+  </div>
+</footer>
+
+<dialog id="viewer" aria-label="Photo">
+  <img id="viewer-img" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="">
+  <div class="low"><p id="viewer-cap"></p><button class="btn" type="button" id="viewer-close">Close</button></div>
+</dialog>
+
+<script src="js/site.js" defer></script>
+<script src="js/vendor/three.js" defer></script>
+<script src="js/device-skin.js" defer></script>
+<script src="js/device.js" defer></script>
+</body>
+</html>
